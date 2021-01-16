@@ -21,7 +21,7 @@ Check the final shapefile to enable a smooth import to PostgreSQL. Often, it nee
    - Right + click the layer, select Properties
    - Select Source
    - Edit the CRS and Save.
-   > **INFO:** This step looks to be not working correctly, when editing the SRS of an existing non-4326
+   > **INFO:** This step looks to be not working correctly, when editing the SRS of an existing non-4326 shapefile
 3. Delete the miscellaneous attributes
    - Right + click the layer, select **Properties**
    - Select **Fields** from the left tabs.
