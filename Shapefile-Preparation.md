@@ -36,7 +36,7 @@ Check the final shapefile to enable a smooth import to PostgreSQL. Often, it nee
    - Wait for the process to finish.
 5. (3) layer logs will be created after step #4.
    - Open the **Attributes Table** of the "Error output" layer to view the errors.
-6. Fix the erroneous layers. This is necessary because it will have an error importing to PostgreSQL, or it may succeed but leafletjs will not render the erroneous GeoJSON. 
+6. Fix the erroneous layers. This is necessary because they will halt the import to PostgreSQL, or the import may succeed but leafletjs will not render the erroneous GeoJSON. 
    - Highlight/select the original layer
    - Go to **Vector geometry** -> **Fix geometries**
    - A fixed layer will be created.
