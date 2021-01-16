@@ -9,6 +9,4 @@
 2. Enable the available PostGIS extensions for the database. Minimum extension to activate is: `postgis`. 
    - This can be activated using the PgAdmin GUI, under **Servers** -> **[SERVER_NAME]** -> **Databases** -> **[DATABASE_NAME]** -> **Extensions**.
 3. Run postgresql's **shp2pgsql** utility to import the shapefile as SQL data into PostgreSQL. Follow the format below:  
-   ```
-   shp2pgsql -I -s 4326 -W "latin1" CleanShapefile.shp <TABLE_NAME> | psql -d <DB_NAME> -U postgres -h <HOST_NAME>
-   ```
+   `shp2pgsql -I -s 4326 -W "latin1" CleanShapefile.shp <TABLE_NAME> | psql -d <DB_NAME> -U postgres -h <HOST_NAME>`
