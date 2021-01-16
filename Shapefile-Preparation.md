@@ -14,7 +14,7 @@ The shapefile's GeoJSON data aims to be mostly used on a [leafletjs](https://lea
 
 ## Cleaning the Shapefile for PostgreSQL Input
 
-Check the final shapefile to enable a smooth import to PostgreSQL. Often, it needs be processed further to ensure an error-free migration to PostgreSQL.
+Check the final shapefile to enable a smooth import to PostgreSQL. Often, it needs be processed further to ensure an error-free migration.
 
 1. Open QGIS and load the shapefile as a **Layer**.
 2. Update the CRS to 4326.
