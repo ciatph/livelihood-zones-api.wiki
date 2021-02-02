@@ -2,6 +2,9 @@
 
 1. PostgreSQL 9.5+
    - with PostGIS extensions installed and enabled on the target database
+2. Error-free shapefile
+   - the shapefile should be able migrate seamlessly to the postgres DB
+   - follow the steps mentioned in the [**Shapefile Preparation**](https://github.com/ciatph/livelihood-zones-api/wiki/Shapefile-Preparation) guide for more information
 
 ## Steps
 
