@@ -26,7 +26,7 @@ Check the final shapefile to enable a smooth import to PostgreSQL. Often, it nee
    - Right + click the layer, select **Properties**
    - Select **Fields** from the left tabs.
       - Press the Edit button at the top bar.
-      - Select all not-needed fields.
+      - Select all fields that are not needed to be displayed on the web map.
       - Press the Delete button on the top bar.
 4. Scan the shapefile for errors.
    - Open the **Toolbox** button on the topmost right menu.
