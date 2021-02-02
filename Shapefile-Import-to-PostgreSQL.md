@@ -1,7 +1,7 @@
 ## Requirements
 
 1. PostgreSQL 9.5+
-   - with PostGIS extensions installed
+   - with PostGIS extensions installed and enabled on the target database
 
 ## Steps
 
